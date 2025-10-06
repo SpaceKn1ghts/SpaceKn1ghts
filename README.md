@@ -12,4 +12,4 @@
 
 ###### 〝 *It's Halloween,* everyone's *entitled to one good scare*.‶ 
 
-<sub>[ATABOOK](https://toonzer.atabook.org/)ㅤㅤㅤ✧ㅤㅤㅤ[PRONOUNS](https://pronouns.cc/@TOONZ  )</sub>
+<sub>[ATABOOK](https://toonzer.atabook.org/)ㅤㅤㅤ✧ㅤㅤㅤ[PRONOUNS](https://pronouns.cc/@Nilla  )</sub>
