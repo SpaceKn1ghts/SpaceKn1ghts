@@ -24,7 +24,7 @@
 
 **MY AWESOME FRIENDS**
 
-<sup> ♡ MY WIFE SHURIKEN!! [♡](https://github.com/silvershuriken) ㅤ Disturbance [✦](https://github.com/BlackrocksGreatest) ㅤ Ace [⟢](https://github.com/arachnidace) ㅤ Dirk [★](https://github.com/timaeusTT) ㅤ Nick [ıllı](https://github.com/directfies)   Shin [ᐢᗜᐢ](https://github.com/0katanas4u)ㅤ    Isaac [ᶻz](https://github.com/peeshit)  </sup>
+<sup> ♡ MY WIFE SHURIKEN!! [♡](https://github.com/silvershuriken) ㅤ Disturbance [✦](https://github.com/BlackrocksGreatest) ㅤ Ace [⟢](https://github.com/arachnidace) ㅤ Dirk [★](https://github.com/timaeusTT) ㅤ Nick [ıllı](https://github.com/directfies)   Isaac [ᶻz](https://github.com/peeshit)   Shin [ᐢᗜᐢ](https://github.com/0katanas4u) </sup>
 
 non pt/github oomfs = Star, Bori, Kier & Vivi, Inkz, Hige ♡ LOVE YOU GUYS!
 
