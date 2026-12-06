@@ -1,15 +1,27 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=SpaceKn1ghts&color=262626&label=halloween.)
+![](https://komarev.com/ghpvc/?username=SpaceKn1ghts&color=BF1313&label=phighters.)
 
-<img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c9e8a0e4-c1bf-4bdf-b8e5-3e77b23875f4/ddyuyqv-d53d9a73-dd81-4f37-8a47-898791884e1f.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2M5ZThhMGU0LWMxYmYtNGJkZi1iOGU1LTNlNzdiMjM4NzVmNFwvZGR5dXlxdi1kNTNkOWE3My1kZDgxLTRmMzctOGE0Ny04OTg3OTE4ODRlMWYuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.zgp8Suvan9WHuUFPDtm2e6RHBhysE9WNELchazIXdbo" width="18px">
+<img width="2047" height="439" alt="image" src="https://github.com/user-attachments/assets/44943ea6-1baa-4f3f-97ed-bf628a12e818" />
 
-###### The Blackest Eyes. The Devils Eyes.
+<img src="https://files.catbox.moe/lnqc87.jpg" width="400px"> 
 
-<div align="center">
+WATCH THIS TRICK!
 
-<img src="https://files.catbox.moe/r5ng9u.png" width="330px">
+<img src="https://64.media.tumblr.com/281161b5a8bd0c76c03ef054d5c19930/d75f68af8340fa83-aa/s75x75_c1/64d3673af38663fccff37745e853c930fb2fe963.gifv" width=50px>
 
-###### 〝 *It's Halloween,* everyone's *entitled to one good scare*.‶ 
+<img src="https://64.media.tumblr.com/6def7385c411bd08aa8f014bf8174b49/c86c3d197e1a6897-48/s75x75_c1/e1fcad66149b658eefbadd8b2363357aed42a8fa.gifv" width=50px>
 
-<sub>[ATABOOK](https://toonzer.atabook.org/)ㅤㅤㅤ✧ㅤㅤㅤ[PRONOUNS](https://pronouns.cc/@D1ce  )</sub>
+<img src="https://64.media.tumblr.com/d48dc9b8af16a02447ddd2f087478b02/366125dac51237bb-25/s2048x3072/9afb9e575e20614efc5818a54b865625e2e2b6a7.gifv">
+
+[prns](https://pronouns.cc/@D1ce) ᐢ..ᐢ [ata](https://sk8board.atabook.org/)
+
+MY AWESOME FRIENDS
+
+<sup> MY WIFE SHURIKEN!! [♡](https://github.com/silvershuriken) ㅤ Disturbance [✦](https://github.com/BlackrocksGreatest) ㅤ Ace [⟢](https://github.com/arachnidace) ㅤ Dirk [★](https://github.com/timaeusTT) ㅤ Nick [ıllı](https://github.com/directfies)   Shin [ᐢᗜᐢ](https://github.com/0katanas4u)ㅤ </sup>
+
+non pt and github oomfs = Star/Andro, RB-GC, Orion & Vix, Inkz, Hige, Firey  ♡ LOVE YOU GUYS!
+
+<img src="https://64.media.tumblr.com/6ada4ebc86b6a872f4ff2bf9f9d29b20/c86c3d197e1a6897-be/s2048x3072/628d41d8431683d54abe7648da8b1912e7629915.pnj">
+
+
